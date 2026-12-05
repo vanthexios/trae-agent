@@ -1,5 +1,3 @@
-> **Upstream Attribution:** Vanthex English Edition of [bytedance/trae-agent](https://github.com/bytedance/trae-agent), originally developed by its upstream authors and distributed under the **MIT** license. All original `LICENSE`, `NOTICE`, and copyright notices are preserved intact.
-
 <p align="center">
   <a href="https://vanthex.io">
     <img src="./assets/vanthex-logo.png" alt="Vanthex Logo" width="220" />
